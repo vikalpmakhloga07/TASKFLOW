@@ -1,0 +1,138 @@
+.app {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 36px;
+  color: #2563eb;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #666;
+}
+
+.add-task-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.add-task-form input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.add-task-form button {
+  padding: 12px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.task-board h2 {
+  margin-bottom: 15px;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px #00000010;
+}
+
+.task-card span {
+  flex: 1;
+  text-align: left;
+  cursor: text;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.task-card input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #2563eb;
+  cursor: pointer;
+}
+
+.task-card button {
+  padding: 6px 12px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.task-card .delete-btn {
+  background: #dc2626;
+}
+
+.task-card .edit-btn {
+  background: #64748b;
+}
+
+.edit-input {
+  flex: 1;
+  padding: 6px 8px;
+  font-size: 16px;
+  border: 1px solid #2563eb;
+  border-radius: 5px;
+}
+
+.task-count {
+  margin: 10px 0 20px;
+  color: #666;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filters button {
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.filters button.active-filter {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+.empty-message {
+  padding: 20px;
+  text-align: center;
+  color: #777;
+  background: white;
+  border-radius: 8px;
+}

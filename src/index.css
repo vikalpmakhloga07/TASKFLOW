@@ -1,0 +1,38 @@
+/* Global base styles. The app uses one light theme, so we tell the browser
+   not to switch form controls to dark mode on a dark-mode OS. */
+:root {
+  color-scheme: light;
+  font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.5;
+  color: #222;
+  background: #f4f6f8;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+h1,
+h2 {
+  font-weight: 600;
+  color: #111;
+}
+
+h2 {
+  font-size: 22px;
+}
